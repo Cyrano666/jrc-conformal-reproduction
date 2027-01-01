@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite the reproduction archive and the associated paper when using these records."
+title: "Joint Rank Calibration: reproduction archive"
+type: dataset
+authors:
+  - family-names: Feng
+    given-names: Xin
+    orcid: "https://orcid.org/0009-0008-3242-7961"
+  - family-names: Tang
+    given-names: Chengsi
+    orcid: "https://orcid.org/0009-0003-0220-7945"
+  - family-names: Yang
+    given-names: Decong
+    orcid: "https://orcid.org/0009-0009-9295-5149"
+repository-code: "https://github.com/Cyrano666/jrc-conformal-reproduction"
+url: "https://github.com/Cyrano666/jrc-conformal-reproduction/releases/tag/v1.0.0"
+version: "1.0.0"

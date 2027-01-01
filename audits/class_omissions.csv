@@ -1,0 +1,5 @@
+policy,runs,low_runs,any_class_lost_runs,true_class_lost_runs,low_pct,any_class_lost_pct,true_class_lost_pct,true_class_loss_per_1000,true_class_gain_per_1000
+Fixed 75%,16800,6692,6618,5727,39.833333,39.392857,34.089286,4.271988,4.255834
+JRC,16800,343,340,287,2.041667,2.023810,1.708333,0.279288,15.665594
+Bonferroni HG,16800,76,75,64,0.452381,0.446429,0.380952,0.033600,16.058320
+Uniform-prior CS,16800,4,4,4,0.023810,0.023810,0.023810,0.002656,14.940688
