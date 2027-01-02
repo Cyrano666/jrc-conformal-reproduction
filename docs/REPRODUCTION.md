@@ -1,6 +1,6 @@
 # Reproduction guide
 
-Use the [v1.0.0 source](https://github.com/Cyrano666/jrc-conformal-reproduction/tree/v1.0.0) with its [numerical archive](https://github.com/Cyrano666/jrc-conformal-reproduction/releases/tag/v1.0.0). Run commands from the repository root in Python 3.12, with assertions enabled. Keep the original directory names because the scripts resolve files relative to them.
+Use the [numerical archive v1.0.0](https://github.com/Cyrano666/jrc-conformal-reproduction/releases/tag/v1.0.0) with the main branch to reproduce the manuscript figure labels. The [v1.0.0 source](https://github.com/Cyrano666/jrc-conformal-reproduction/tree/v1.0.0) produces the same numerical results with the earlier axis and legend text. Run commands from the repository root in Python 3.12, with assertions enabled. Keep the original directory names because the scripts resolve files relative to them.
 
 ## Choose the check
 
@@ -42,7 +42,7 @@ python revision7/prior_audit.py --full
 python visualization/rebuild_figures.py
 ```
 
-The first two commands create timestamped output directories for 354 and 45 fits. The prior analysis and figure scripts write named outputs, so run them in a working copy. Figures 2–7 use recorded numerical results. Figure 1 is an explanatory diagram.
+The first two commands create timestamped output directories for 354 and 45 fits. The prior analysis and figure scripts write named outputs, so run them in a working copy. Figures 2–7 use recorded numerical results. Figure 1 is an explanatory diagram. In Figure 5, the horizontal axis measures the mean number of extra classes allowed per window. The vertical axis measures the percentage of calibration labels saved. In Figure 6, the uniform-prior confidence sequence is the prior/posterior-ratio procedure with a uniform prior. The markers show stopping times. The rest of each curve is a retrospective replay.
 
 ## Paper to file map
 

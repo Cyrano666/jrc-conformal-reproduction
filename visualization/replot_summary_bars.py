@@ -25,7 +25,7 @@ for i,(ax,score) in enumerate(zip(axes,['LAC','APS'])):
         values.extend(dict(figure=2,score=score,dataset=d,policy=policy,percent=float(v)) for d,v in zip(ds,y))
     ax.set_xticks(range(7),names,rotation=35,ha='right');ax.set_ylim(0,80);ax.set_yticks([0,20,40,60,80]);style(ax)
     ax.text(0,1.055,'('+chr(97+i)+') '+score,transform=ax.transAxes,fontsize=10)
-axes[0].set_ylabel('Reference labels saved (%)')
+axes[0].set_ylabel('Calibration labels saved (%)')
 handles,lab=axes[0].get_legend_handles_labels();fig.legend(handles,lab,loc='upper center',bbox_to_anchor=(.55,1.005),ncol=3,frameon=False,handlelength=1.5,columnspacing=1.3)
 finish(fig,2)
 policies=['horizon','hypergeom','martingale','fixed_25','fixed_50','fixed_75','midpoint','uncorrected'];ticks=['JRC','HG','CS','25%','50%','75%','Mid','Uncorr.']

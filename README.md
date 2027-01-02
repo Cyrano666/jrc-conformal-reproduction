@@ -9,7 +9,7 @@ How many calibration labels do we need before we can keep every class that full 
 Use Python 3.12. The first check needs only the standard library. It compares the tracked summaries with the paper and verifies the protocol hashes.
 
 ```sh
-git clone --branch v1.0.0 --depth 1 https://github.com/Cyrano666/jrc-conformal-reproduction.git
+git clone --depth 1 https://github.com/Cyrano666/jrc-conformal-reproduction.git
 cd jrc-conformal-reproduction
 python audits/check_results.py
 ```
@@ -49,4 +49,4 @@ The [release](https://github.com/Cyrano666/jrc-conformal-reproduction/releases/t
 - [HHAR study](confirmation_hhar/README.md)
 - [Archive citation](CITATION.cff)
 
-The numbered directories preserve the paths used by the study scripts. For consistent comparisons, keep the code and numerical archive at the same release.
+The numbered directories preserve the paths used by the study scripts. The main branch uses the v1.0.0 numerical archive. It updates figure labels while preserving the v1.0.0 calculations.
